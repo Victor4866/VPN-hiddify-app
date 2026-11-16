@@ -70,7 +70,11 @@ Repository **Settings > Secrets and variables > Actions > Variables**:
 gh variable set MSSTORE_PRODUCT_ID --repo hiddify/hiddify-app --body 9NXXXXXXXXXX
 ```
 
-Without it the sync workflow skips itself. No secrets are needed.
+Without it, scheduled syncs explicitly skip the Store work. A manual run without
+it fails with a configuration error. Existing installations that stored the same
+value as a secret remain supported, but the variable takes precedence. Unsigned
+preview builds do not need a Store product or this setting. Do not copy the
+upstream Store ID into a fork: use your own product when publishing to the Store.
 
 ## Each release
 
