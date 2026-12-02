@@ -1,8 +1,8 @@
 # IOS8 VPN 客户端
 
-> **IOS8 VPN 客户端｜最后更新时间：2026-12-02 22:24（北京时间）** · [中文维护与交接](docs/HANDOFF.zh-CN.md)
+> **IOS8 VPN 客户端｜最后更新时间：2026-12-02 22:28（北京时间）** · [中文维护与交接](docs/HANDOFF.zh-CN.md)
 
-**基于 Hiddify / sing-box 的公开 Fork 二次开发。** 产品名称：**IOS8 VPN**；默认界面语言：简体中文。
+**基于 Hiddify / sing-box 的公开派生仓库 二次开发。** 产品名称：**IOS8 VPN**；默认界面语言：简体中文。
 
 客户端仓库：<https://github.com/Victor4866/VPN-hiddify-app>
 
@@ -24,7 +24,7 @@
 
 | 模块 | 状态 |
 |---|---|
-| Hiddify 公开 Fork | 已验证 |
+| Hiddify 公开派生仓库 | 已验证 |
 | 默认简体中文 | 已提交第一批改造 |
 | 中文界面品牌字符串 | 已提交第一批改造 |
 | iOS 显示名称与 IOS8 深链 | 已提交第一批改造 |
@@ -38,7 +38,7 @@
 
 ## 技术基础
 
-- Flutter：Windows 与 iOS 共用 UI。
+- Flutter：Windows 与 iOS 共用界面。
 - sing-box：客户端网络核心。
 - Windows：沿用上游 TUN / 系统服务实现。
 - iPhone：沿用上游 Packet Tunnel Provider / Network Extension。
@@ -46,7 +46,7 @@
 
 ## 上游与许可
 
-本仓库是 <https://github.com/hiddify/hiddify-app> 的公开 Fork，不是 Hiddify 官方发行版。
+本仓库是 <https://github.com/hiddify/hiddify-app> 的公开派生仓库，不是 Hiddify 官方发行版。
 
 - 保留根目录 `LICENSE.md` 中的 Hiddify Extended GPL v3 及附加条件。
 - 保留 Hiddify、sing-box 和其他第三方组件的版权与许可声明。
