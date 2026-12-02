@@ -1,5 +1,7 @@
 # IOS8 VPN 客户端
 
+> [中文维护交接](docs/HANDOFF.zh-CN.md) · 更新：2026-12-02 22:00 UTC+08:00（北京时间）
+
 **基于 Hiddify / sing-box 的公开 Fork 二次开发。** 产品名称：**IOS8 VPN**；默认界面语言：简体中文。
 
 客户端仓库：<https://github.com/Victor4866/VPN-hiddify-app>
