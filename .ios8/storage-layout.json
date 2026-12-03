@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "project": "Victor4866/VPN-hiddify-app",
+  "source": "源码",
+  "data": "数据",
+  "outputs": "出餐口",
+  "backup": "备份",
+  "diskRootEnv": "IOS8_STORAGE_ROOT"
+}
